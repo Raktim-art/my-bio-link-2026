@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Links - Raktim Baruah</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* Main Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden; /* Scroll bondho koribo */
+        }
+
+        /* --- Live Wallpaper (Video Background) Settings --- */
+        #bg-video {
+            position: fixed;
+            right: 0;
+            bottom: 0;
+            min-width: 100%;
+            min-height: 100%;
+            z-index: -2; /* Sobor pisot thakibo */
+            object-fit: cover;
+        }
+
+        /* Video r oporot kola rongor layer (jate text bur bhalke dekhe) */
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5); /* 50% dark overlay */
+            z-index: -1;
+        }
+
+        /* Glassmorphism Card Style */
+        .container {
+            background: rgba(255, 255, 255, 0.1); /* Olop transparent */
+            backdrop-filter: blur(15px); /* Glass effect */
+            border-radius: 20px;
+            padding: 40px;
+            width: 90%;
+            max-width: 400px;
+            text-align: center;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            animation: fadeIn 1.5s ease;
+            position: relative;
+            max-height: 90vh; /* Mobile t jate besi dangor nohoi */
+            overflow-y: auto; /* Jodi links besi hoi, scroll hobo */
+        }
+
+        /* Scrollbar lukai dibole (Optional) */
+        .container::-webkit-scrollbar {
+            display: none;
+        }
+
+        /* Profile Image */
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid rgba(255,255,255,0.8);
+            margin-bottom: 15px;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .profile-img:hover {
+            transform: scale(1.1);
+        }
+
+        h2 {
+            color: white;
+            margin-bottom: 5px;
+            letter-spacing: 1px;
+        }
+
+        p {
+            color: #ddd;
+            margin-bottom: 25px;
+            font-size: 0.9rem;
+        }
+
+        /* Links Section */
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .link-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px;
+            background: rgba(255, 255, 255, 0.9);
+            color: #333;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .link-btn i {
+            margin-right: 10px;
+            font-size: 1.2rem;
+        }
+
+        /* Hover Effects */
+        .link-btn:hover {
+            transform: translateY(-3px);
+            color: white;
+        }
+
+        .github:hover { background: #333; }
+        .youtube:hover { background: #FF0000; }
+        .facebook:hover { background: #1877F2; }
+        .insta-real:hover { background: #E1306C; }
+        .discord:hover { background: #5865F2; }
+        .insta-game:hover { background: #833AB4; }
+
+        /* Footer (Made by Raktim) */
+        .footer {
+            margin-top: 25px;
+            font-size: 0.75rem;
+            color: rgba(255, 255, 255, 0.6);
+            letter-spacing: 0.5px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 15px;
+        }
+        
+        .footer span {
+            color: #ffdd57;
+            font-weight: bold;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <video autoplay muted loop id="bg-video">
+        <source src="background0.1.mp4" type="video/mp4">
+        Your browser does not support HTML5 video.
+    </video>
+
+    <div class="overlay"></div>
+
+    <div class="container">
+        <img src="https://img.sanishtech.com/u/be2f838eb911af3bd32a90a4ffa9f452.png" alt="Profile" class="profile-img">
+        
+        <h2>Raktim Baruah</h2>
+        <p>@RS_X_Assam | Gamer & Creator</p>
+
+        <div class="links">
+            <a href="https://github.com/Raktim-art" class="link-btn github"><i class="fab fa-github"></i> GitHub</a>
+            <a href="https://www.youtube.com/channel/UCsMnWj861LKoGw4Uxq9GCIg" class="link-btn youtube"><i class="fab fa-youtube"></i> YouTube</a>
+            <a href="https://www.facebook.com/profile.php?id=61571852183029" class="link-btn facebook"><i class="fab fa-facebook"></i> Facebook</a>
+            <a href="https://www.instagram.com/raktim_art/" class="link-btn insta-real"><i class="fab fa-instagram"></i> Instagram Reels</a>
+            <a href="#" class="link-btn discord"><i class="fab fa-discord"></i> Discord</a>
+            <a href="https://www.instagram.com/ronspectrax_assam/" class="link-btn insta-game"><i class="fas fa-gamepad"></i> Instagram Gaming</a>
+        </div>
+
+        <div class="footer">
+            Made with <i class="fas fa-heart" style="color: red;"></i> by <span>Raktim Baruah</span>
+        </div>
+    </div>
+
+</body>
+</html>
